@@ -1,0 +1,171 @@
+'use strict';
+
+// Product ID maps to name, price in INR, image stem, description, category and optional prompt.
+// Keep IDs stable because saved shopping bags reference them.
+const items = {
+  4: ['Custom design', null, '', 'Describe a gift you have in mind.', 'Custom'],
+  5: [
+    'Anniversary Calendar Keychains',
+    99,
+    'p0',
+    'Carry the day you met, with your names and a tiny red mark on the calendar.',
+    'Keychains',
+    'Names and special date',
+  ],
+  6: [
+    'Ghost Couple Keychains',
+    99,
+    'p1',
+    'One black ghost and one white. Keep one and give the other to your favourite person.',
+    'Keychains',
+  ],
+  7: [
+    'Playful Bear Keychains',
+    99,
+    'p2',
+    'Give your best friend a bear to match yours, striped bandages and all.',
+    'Keychains',
+  ],
+  8: [
+    'Bear & Panda Keychains',
+    99,
+    'p3',
+    'Split this rosy-cheeked pair with a friend who always picks the panda.',
+    'Keychains',
+  ],
+  9: [
+    'Floral Spotify Code Keychain',
+    99,
+    'p4',
+    'Carry the song that reminds you of them, framed in pressed petals and gold flakes.',
+    'Keychains',
+    'Song title and artist or Spotify link',
+  ],
+  10: [
+    'Midnight Initial Keychain',
+    49,
+    'p5',
+    'Spot your keys at a glance with a black initial edged in silver flakes.',
+    'Keychains',
+    'Your initial',
+  ],
+  11: [
+    'Rose Petal Date Frame',
+    399,
+    'p6',
+    'Mark a wedding or anniversary in rose petals with a wide frame for your shelf.',
+    'Frames',
+    'Date to display',
+  ],
+  12: [
+    'Porsche Blueprint Display',
+    999,
+    'p7',
+    'For the person who studies every detail. A white miniature sits over its technical drawing.',
+    'Displays',
+  ],
+  13: [
+    'Porsche Leopard Display',
+    999,
+    'p8',
+    'Give a car lover a bold desk piece with a white miniature against leopard print.',
+    'Displays',
+  ],
+  14: [
+    'Botanical Wedding Date Frame',
+    399,
+    'p9',
+    'Turn your wedding date and initials into a vertical display of delicate pressed flowers.',
+    'Frames',
+    'Wedding date and initials',
+  ],
+  15: [
+    'Murugan Photo Keychain',
+    69,
+    'murugan',
+    'Choose one of five designs to carry on your keys or bag. Each keychain holds one image.',
+    'Devotional',
+  ],
+  16: [
+    'Green Murugan Frame',
+    499,
+    'murugan-frame',
+    'A gold Vel and Tamil lettering on deep green resin. The matching stand is included.',
+    'Devotional',
+  ],
+  17: [
+    'Pink Ganesh',
+    79,
+    'pink-ganesh',
+    'A small pink Ganesh with a gold edge for a prayer shelf or a return gift.',
+    'Devotional',
+  ],
+  18: [
+    'Light Blue D Keychain',
+    79,
+    'blue-d',
+    'A little gift for someone whose name starts with D, finished with silver flecks.',
+    'Keychains',
+  ],
+  19: [
+    'Blue & Gold Phone Case',
+    499,
+    'blue-gold',
+    'Give your phone a marbled finish with deep blue swirls and fine gold veins.',
+    'Phone cases',
+  ],
+  20: [
+    'Black & Gold Phone Case',
+    299,
+    'black-gold',
+    'Let your phone colour show through smoky black resin and fine gold accents.',
+    'Phone cases',
+  ],
+  21: [
+    'Black & Gold Name Case',
+    399,
+    'gold-name',
+    'Make it theirs with a gold name between two corners of gold flakes.',
+    'Phone cases',
+  ],
+  22: [
+    'Pink & White Phone Case',
+    299,
+    'pink-white',
+    'Dress your phone in a soft pink-to-white fade with a scattering of gold.',
+    'Phone cases',
+  ],
+  23: [
+    'Dried Rose & Gold Name Case',
+    399,
+    'rose-name',
+    'Give them flowers they can carry every day, with a name set beneath dried petals.',
+    'Phone cases',
+  ],
+};
+const collection = [10, 23, 11, 9, 15, 16, 17, 18, 19, 20, 21, 22, 5, 6, 7, 8, 14, 12, 13];
+const styles = ['Moonlit temple', 'Golden sunset', 'Green & gold', 'White backdrop', 'Blue sky'];
+const filters = [
+  'All',
+  'Keychains',
+  'Phone cases',
+  'Frames',
+  'Devotional',
+  'Pairs',
+  'Displays',
+  'Under ₹100',
+];
+const bundles = [
+  [
+    'A date to remember',
+    11,
+    5,
+    'Give them a frame for home and matching calendar keychains to take along.',
+  ],
+  [
+    'Two blessings',
+    16,
+    15,
+    'A Murugan frame with its stand and one Murugan keychain in your chosen design.',
+  ],
+];
